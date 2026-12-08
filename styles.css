@@ -321,3 +321,17 @@ details[open] summary::before { background: linear-gradient(var(--ink), var(--in
 @media (max-width: 700px) {
   .skill-row { grid-template-columns: 1fr; gap: 10px; padding: 16px 18px; }
 }
+
+/* ---------- section numbers ---------- */
+.sec-num { display: flex; align-items: center; gap: 12px; margin: 0 0 10px; font-size: 14px; font-weight: 600; color: var(--green); letter-spacing: .04em; font-variant-numeric: tabular-nums; }
+.sec-num::after { content: ""; width: 40px; height: 1px; background: currentColor; opacity: .55; }
+
+/* ---------- icon links ---------- */
+.icon-links { display: flex; align-items: center; gap: 22px; }
+.icon-links a { color: var(--ink); display: inline-flex; padding: 2px; border-radius: 6px; transition: color .15s; }
+.icon-links a:hover { color: var(--green); }
+.icon-links svg { width: 24px; height: 24px; display: block; }
+.hero-icons a { color: #f2f4f3; }
+.hero-icons a:hover { color: #3fcf9f; }
+.contact .icon-links { margin-top: 4px; }
+.contact > p.sec-num { color: var(--green); margin: 0 0 10px; max-width: none; }
